@@ -20,6 +20,13 @@ Sidekiq / Resque · AMQP · Docker · Kubernetes
 **Practices:** TDD, DDD, hexagonal architecture, CQRS, event sourcing, CI/CD,
 AI-assisted development
 
+## Projects
+
+- [ai-harness](https://github.com/charleshsb/ai-harness): rules, skills and git
+  hooks for reviewable AI-assisted coding: portable core, Claude Code adapter.
+- [mac-setup](https://github.com/charleshsb/mac-setup): everything needed to bring
+  a fresh Mac to a working state, with no secrets in it.
+
 ## Links
 
 [Portfolio](https://www.stasboyeldieu.com) ·
